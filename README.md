@@ -40,7 +40,7 @@ Algorithm
 - Type your code in New Editor.
 - Save the file.
 - Execute the code.
-- If any Error, correct it in code and execute again.
+- If any Error,correct it in code and execute again.
 # CODE
 ```
 clc;
